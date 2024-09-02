@@ -2,7 +2,7 @@ Welcome to the ansible wiki!
 
 # **what is Ansible?**?
 Ansible is an open-source automation tool used primarily for configuration management, application deployment, and task automation. It is known for its simplicity and ease of use, making it a popular choice for managing both small and large-scale IT environments.
-## Key Features of Ansible
+# Key Features of Ansible
 
 1. **Agentless**: Ansible does not require any special agents or daemons to be installed on the target machines. It uses SSH (or WinRM for Windows) to communicate with remote hosts, which simplifies setup and management.
 
